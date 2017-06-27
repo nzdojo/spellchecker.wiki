@@ -18,10 +18,12 @@ The test approach takes its cues from xUnit patterns by Gerald Meszaros.  Can be
 
 The implementation drove itself to two classes, A class for the client (spellChecker) to use and a collaborator (hashStrategy) that would handle the details of hashing the words.  Aiming to expressive in the code as possible with intent revealing names in both tests and implementation code.  
 
-Javascript, I found, has statements that seem more readable for manipulating the hash value to obtain the bits for the hash indices.  I opted to use those to assist in readability.   There are some comments that suggest more refactoring could occur.  As it stands it fits to Beck's 4 rules, but it feels like it could go elsewhere - especially the hashing algorithm and the check for existence, this being absolute rather than maybe.  But not yet.
+Javascript, I found, has statements that seem more readable for manipulating the hash value to obtain the bits for the hash indices.  I opted to use those to assist in readability.   There are some comments that suggest more refactoring could occur.  As it stands it fits to Beck's 4 rules for the most part (the tests has some duplication, but not excessive), but it feels like it could go elsewhere - especially the hashing algorithm and the check for existence, this being absolute rather than maybe.  But not yet.
 
 The spellChecker had the bitMap of words.  Working with a small dictionary of words, it worked with words that should be in the dictionary and those that shouldn't.
 
-What about a load scenario.  A larger 
+What about a load scenario.  A larger dictionary of words, like the huge amount provided in dojo instructions.  For this a new fixture was created and a brute force load of all the words into the bitmap was made.  This pushed the implementation beyond it's limit.  It created many 'collisions' in the hash map.  It had become unreliable.  
+
+I had an implementation, it worked for a small set of words but it's not yet fit for purpose. A spell checker would need to be reliable for something like a person sitting on their word processor to use.  So, the implementation needs more work.  The hashmap needs to big bigger.  It will only allow up 1024 bits.  That's a limit.  Ideas of larger bitmaps, buckets of bits come to mind.  Maybe there is something I'm not even aware of, yet to be discovered.
 
 
