@@ -1,10 +1,10 @@
 My notes mostly created before starting the dojo.   
 
-Found myself having to find out what a bloom filter was.  Reacquaint myself with hashing, bit shifting and a little rusty in the programming environment.
+I found myself having to find out what a bloom filter was.  Reacquaint myself with hashing, bit shifting and a little rusty in the programming environment.
 
 My first thoughts almost always turn to design.  What classes might be needed, what data structures?  How will they collaborate?  This quickly turns into a rabbit hole, but still useful in getting immersed in the problem.
 
-I turn to tests and the candidate tests and listing those out - cues take from Kent Beck and J Brains.  Several questions pop up during this process, I will need to find out some unknowns.  I need to think through my understanding of the mapping of logic/algorithm to the programming language.  Try to write out everything to empty the mind and not forget.  Here are the photos of the notes https://goo.gl/photos/Nykonh3Ew53jz8Nn7
+I turn to tests and the candidate tests and listing those out - cues taken from Kent Beck and J Brains.  Several questions pop up during this process, I will need to find out some unknowns.  I need to think through my understanding of the mapping of the logic/algorithm to the programming language.  Try to write out everything to empty the mind and not forget.  Here are the photos of the notes https://goo.gl/photos/Nykonh3Ew53jz8Nn7
 
 Getting down to coding was with a little trepidation, as I'd not done this sort data structure and problem for some time.
 
