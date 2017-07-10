@@ -12,7 +12,7 @@ Getting the environment and a file checked in was a decent place to start.  A mi
 
 The next micro test is to implement the kernel test, an empty string is spelt correctly.  Got that passing.  Obviously not a usable program, but the goal is to build to usable with tested always working code although incomplete.
 
-The algorithm started with the non-optimal solution, no bitmap at all, till it progressed to the point where the bitmap should be introduced - doing anything more was a diminishing return.  The temptation was to build in bigger steps by adding my code and perhaps more than needed, it happened at least once.  It's still useful to learn how much to push.  Sometimes you don't know where the line is until you cross it.  It doesn't take long in TDD.
+The algorithm started with the non-optimal solution, no bitmap at all, till it progressed to the point where the bitmap should be introduced - doing anything more was a diminishing return.  The temptation was to build in bigger steps by adding more code and perhaps more than needed, it happened at least once.  It's still useful to learn how much to push.  Sometimes you don't know where the line is until you cross it.  It doesn't take long in TDD.
 
 The test approach takes its cues from xUnit patterns by Gerald Meszaros.  Can be somewhat verbose, but I prefer that to excessive in-lining.  It's an approach I prefer and others may not.  I'd make my case for it and see where it lands.  Team can make it's decision and I'd be happy with it.  
 
